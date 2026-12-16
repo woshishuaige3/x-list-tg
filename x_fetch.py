@@ -18,16 +18,17 @@ logging.basicConfig(
 
 ACCOUNTS = [
     "fupenglondon", "aleabitoreddit", "pcbanalysis", "jukan05",
-    "shufen46250836", "alpha101xyz", "xiaomustock", "fi56622380",
+    "shufen46250836", "xiaomustock", "fi56622380",
     "ArtofSpecuycky", "qinbafrank", "iamai_omni", "Franktradinglog",
-    "syhytu8i", "LinQingV", "fxtrader", "nft_hu",
+    "LinQingV", "fxtrader", "nft_hu",
     "MacroMargin", "ShanghaoJin", "BigbirdflyChan", "mingchikuo",
     "labubu_trader",
     "au_xbt",
-    "PhyrexNi", "pequityresearch",
-    "TJ_Research", "fannaoxiaoyang", "RYANHINGSHING",
+    "pequityresearch",
+    "TJ_Research", "fannaoxiaoyang",
     "LIWEI_TWCapital",
     "GavinSBaker",
+    "EliasVanceQuant", "Corsica267", "SHcmdty", "octopusycc",
 ]
 
 
